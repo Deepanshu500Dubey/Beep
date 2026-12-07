@@ -1,0 +1,22 @@
+{
+  "total_messages": 200,
+  "local_ml_count": 144,
+  "groq_fallback_count": 56,
+  "local_ml_pct": 72.0,
+  "groq_fallback_pct": 28.0,
+  "fallback_model": "openai/gpt-oss-20b",
+  "reply_model": "openai/gpt-oss-120b",
+  "measured_fallback_prompt_tokens": 25749,
+  "measured_fallback_completion_tokens": 1454,
+  "avg_fallback_prompt_tokens_per_call": 459.8,
+  "avg_fallback_completion_tokens_per_call": 25.96,
+  "measured_reply_prompt_tokens_10": 4593,
+  "measured_reply_completion_tokens_10": 977,
+  "avg_reply_prompt_tokens_per_call": 459.3,
+  "avg_reply_completion_tokens_per_call": 97.7,
+  "actual_run_cost_usd_200_tag_plus_10_replies": 0.00711,
+  "cost_per_1000_tagging_only_hybrid_usd": 0.024504,
+  "cost_per_1000_tagging_only_pure_llm_usd": 0.087514,
+  "cost_per_1000_tagging_plus_all_replies_usd": 0.24544,
+  "routing_savings_pct": 72.0
+}

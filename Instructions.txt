@@ -1,0 +1,34 @@
+BEEP HIRING TASK · GEN AI TOOLS & AUTOMATION · "Automate a support inbox"
+
+Pehla Kadam (fictional) gets hundreds of WhatsApp support messages a day from students. You will automate the first pass.
+
+Files: support_messages_200.csv (200 messages, Hinglish and English) and reply_policy.txt (the 8 intents and the reply rules).
+
+1. Build a workflow with any tool (Claude, ChatGPT, Gemini, n8n, Make, Zapier, Python...) that tags every message with exactly one of the 8 intents in reply_policy.txt.
+2. For 10 messages of your choice (at least one per intent you can), draft the reply following the policy.
+3. Output a Google Sheet with columns: message_id, intent, draft_reply (draft_reply only for your 10).
+4. Tell us the cost of running your workflow per 1,000 messages and how you worked it out.
+5. Share the workflow itself so we could rerun it: an n8n/Make export, a script, or your exact prompts.
+
+We grade your intents against our own labels, so accuracy matters more than polish.
+
+HOW TO SUBMIT
+Submit by Thursday 10 December 2026, 11:59 pm IST here: https://app.youform.com/forms/zp9defmm?track=ai
+The form asks for: your answers, a public link to your work, what broke and what you threw away, the prompts you used, your joining date, commute, 12-month goal and expected CTC.
+
+RULES
+- Any AI tool is allowed. Paste your prompts. If shortlisted, you will change your own work live on a short call.
+- Honest limits score higher than polished claims. Say what you could not do.
+- Expected time: 60 to 90 minutes. Do not spend days on it.
+- The role is full-time, in person at our office in Baner, Pune.
+- Pehla Kadam is a fictional company made up for this task. All data on this page is made up.
+Pehla Kadam (a fictional company) · support reply policy
+Intents to use (exactly these 8): payment_failed, refund_request, certificate_not_received, login_issue, course_access, price_question, job_guarantee_question, stop_messages
+Rules for drafted replies:
+1. Payment failed with money debited: auto-reversal within 5-7 working days; ask for the UPI transaction ID; never promise an instant refund.
+2. Refunds: full refund within 7 days of purchase if under 30% of the course is watched; otherwise no refund, offer a course switch.
+3. Certificates are issued within 24 hours of passing the final test; name corrections take 48 hours.
+4. Never promise a job, placement or internship. Say what the course does: skills, a certificate, practice.
+5. Prices: Rs 249 per course; Data Analytics Pro Rs 1,499; no discount codes right now; EMI not available.
+6. 'STOP' or similar: confirm they are unsubscribed in one line, nothing else.
+7. Replies under 60 words, Hinglish if the customer wrote Hinglish, polite, no emojis.

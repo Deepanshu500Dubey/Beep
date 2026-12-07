@@ -1,0 +1,25 @@
+message_id,message,intent
+M018,"payment failed but money debited from my account",payment_failed
+M017,"Transaction failed twice, amount gone. help !!",payment_failed
+M010,"sir paisa kat gaya but course nahi khula asap",payment_failed
+M097,"Please help. bought by mistake yesterday, need refund ?",refund_request
+M016,"Pls reply Please cancel my order and return my money !!",refund_request
+M012,"Bhai refund process kya hai? 3 din pehle liya tha ?",refund_request
+M013,"my certificate pdf never came after the final test pls",certificate_not_received
+M005,"Urgent!! Test pass kiya, certificate kab milega? thanks",certificate_not_received
+M038,"hi, where is my certificate? finished all modules ?",certificate_not_received
+M006,"hello sir, otp nahi aa raha login ke liye asap",login_issue
+M039,"sir cannot login, says user not found",login_issue
+M041,"Urgent!! forgot password, no reset email ?",login_issue
+M061,"Hello sir, module 3 locked even after payment? thanks",course_access
+M095,"sir course khul nahi raha app me pls",course_access
+M031,"sir where do i find my purchased course pls",course_access
+M001,"Pls reply price kya hai spoken english ka",price_question
+M003,"Urgent!! student discount milega?",price_question
+M021,"sir Data Analytics course itna mehenga kyun hai? asap",price_question
+M033,"Bhai internship dilwaoge kya course ke baad",job_guarantee_question
+M002,"Please help. do you give placement guarantee asap",job_guarantee_question
+M082,"Hi, course ke baad job milegi kya? asap",job_guarantee_question
+M028,"hello sir, stop",stop_messages
+M004,"Please help. mat bhejo message baar baar",stop_messages
+M058,"remove my number pls",stop_messages
